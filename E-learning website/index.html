@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIULearn - Online Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1>SIULearn</h1>
+                </div>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <label for="menu-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#courses" class="nav-link">Courses</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Learn Without Limits</h1>
+            <p class="hero-subtitle">Discover thousands of courses and advance your career with expert-led training</p>
+            <div class="hero-buttons">
+                <a href="#courses" class="btn btn-primary">Explore Courses</a>
+                <a href="#contact" class="btn btn-secondary">Get Started</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card card-1">📚</div>
+            <div class="floating-card card-2">💻</div>
+            <div class="floating-card card-3">🎓</div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose SIULearn?</h2>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from industry professionals with years of experience</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>Self-Paced Learning</h3>
+                    <p>Study at your own pace, anytime, anywhere</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📜</div>
+                    <h3>Certificates</h3>
+                    <p>Earn certificates upon course completion</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Community Support</h3>
+                    <p>Join a community of learners and get help when needed</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <main id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Popular Courses</h2>
+            <div class="filter-buttons">
+                <a href="#courses" class="filter-btn active">All</a>
+                <a href="#web-courses" class="filter-btn">Web Development</a>
+                <a href="#design-courses" class="filter-btn">Design</a>
+                <a href="#business-courses" class="filter-btn">Business</a>
+                <a href="#data-courses" class="filter-btn">Data Science</a>
+            </div>
+            <div class="courses-grid">
+                <!-- Web Development Courses -->
+                <article class="course-card" id="web-courses">
+                    <div class="course-image">💻</div>
+                    <div class="course-content">
+                        <span class="course-category">WEB</span>
+                        <h3 class="course-title">Complete Web Development Bootcamp</h3>
+                        <p class="course-instructor">By c.llahi Baxar</p>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <span>⭐</span>
+                                <span>4.8</span>
+                            </div>
+                            <div class="course-price">$99</div>
+                        </div>
+                        <div class="course-details">
+                            <p><strong>Description:</strong> Master web development from scratch. Learn HTML, CSS, JavaScript, React, Node.js, and more. Build real-world projects and land your dream job.</p>
+                            <p><strong>Duration:</strong> 60 hours | <strong>Lessons:</strong> 150 | <strong>Students:</strong> 12,500</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-image">💻</div>
+                    <div class="course-content">
+                        <span class="course-category">WEB</span>
+                        <h3 class="course-title">Advanced JavaScript & React</h3>
+                        <p class="course-instructor">By c.llahi Caato</p>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <span>⭐</span>
+                                <span>4.8</span>
+                            </div>
+                            <div class="course-price">$94</div>
+                        </div>
+                        <div class="course-details">
+                            <p><strong>Description:</strong> Deep dive into modern JavaScript and React. Learn hooks, context, Redux, and build scalable React applications.</p>
+                            <p><strong>Duration:</strong> 55 hours | <strong>Lessons:</strong> 140 | <strong>Students:</strong> 9,800</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-image">💻</div>
+                    <div class="course-content">
+                        <span class="course-category">WEB</span>
+                        <h3 class="course-title">Full Stack Development</h3>
+                        <p class="course-instructor">By Calasow</p>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <span>⭐</span>
+                                <span>4.8</span>
+                            </div>
+                            <div class="course-price">$129</div>
+                        </div>
+                        <div class="course-details">
+                            <p><strong>Description:</strong> Complete full-stack development course covering frontend, backend, databases, and deployment. Build production-ready applications.</p>
+                            <p><strong>Duration:</strong> 80 hours | <strong>Lessons:</strong> 200 | <strong>Students:</strong> 13,200</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Design Courses -->
+                <article class="course-card" id="design-courses">
+                    <div class="course-image">🎨</div>
+                    <div class="course-content">
+                        <span class="course-category">DESIGN</span>
+                        <h3 class="course-title">UI/UX Design Masterclass</h3>
+                        <p class="course-instructor">By muscab</p>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <span>⭐</span>
+                                <span>4.9</span>
+                            </div>
+                            <div class="course-price">$79</div>
+                        </div>
+                        <div class="course-details">
+                            <p><strong>Description:</strong> Learn the fundamentals of UI/UX design. Create beautiful, user-friendly interfaces using modern design principles and tools like Figma and Adobe XD.</p>
+                            <p><strong>Duration:</strong> 45 hours | <strong>Lessons:</strong> 120 | <strong>Students:</strong> 8,900</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-image">🎨</div>
+                    <div class="course-content">
+                        <span class="course-category">DESIGN</span>
+                        <h3 class="course-title">Graphic Design Fundamentals</h3>
+                        <p class="course-instructor">By farmaajo</p>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <span>⭐</span>
+                                <span>4.6</span>
+                            </div>
+                            <div class="course-price">$69</div>
+                        </div>
+                        <div class="course-details">
+                            <p><strong>Description:</strong> Master the basics of graphic design. Learn typography, color theory, composition, and create stunning visual designs.</p>
+                            <p><strong>Duration:</strong> 40 hours | <strong>Lessons:</strong> 90 | <strong>Students:</strong> 7,200</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Business Courses -->
+                <article class="course-card" id="business-courses">
+                    <div class="course-image">💼</div>
+                    <div class="course-content">
+                        <span class="course-category">BUSINESS</span>
+                        <h3 class="course-title">Business Strategy & Management</h3>
+                        <p class="course-instructor">By ilkacase</p>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <span>⭐</span>
+                                <span>4.7</span>
+                            </div>
+                            <div class="course-price">$89</div>
+                        </div>
+                        <div class="course-details">
+                            <p><strong>Description:</strong> Develop strategic thinking and leadership skills. Learn how to build and manage successful businesses in today's competitive market.</p>
+                            <p><strong>Duration:</strong> 50 hours | <strong>Lessons:</strong> 100 | <strong>Students:</strong> 6,500</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-image">💼</div>
+                    <div class="course-content">
+                        <span class="course-category">BUSINESS</span>
+                        <h3 class="course-title">Digital Marketing Essentials</h3>
+                        <p class="course-instructor">By maanka cadde</p>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <span>⭐</span>
+                                <span>4.7</span>
+                            </div>
+                            <div class="course-price">$74</div>
+                        </div>
+                        <div class="course-details">
+                            <p><strong>Description:</strong> Learn SEO, social media marketing, content marketing, and analytics. Grow your business with proven digital marketing strategies.</p>
+                            <p><strong>Duration:</strong> 42 hours | <strong>Lessons:</strong> 95 | <strong>Students:</strong> 8,500</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Data Science Courses -->
+                <article class="course-card" id="data-courses">
+                    <div class="course-image">📊</div>
+                    <div class="course-content">
+                        <span class="course-category">DATA</span>
+                        <h3 class="course-title">Data Science with Python</h3>
+                        <p class="course-instructor">By Ayuub</p>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <span>⭐</span>
+                                <span>4.9</span>
+                            </div>
+                            <div class="course-price">$109</div>
+                        </div>
+                        <div class="course-details">
+                            <p><strong>Description:</strong> Comprehensive data science course covering Python, pandas, NumPy, machine learning, and data visualization. Work on real datasets and projects.</p>
+                            <p><strong>Duration:</strong> 70 hours | <strong>Lessons:</strong> 180 | <strong>Students:</strong> 11,200</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-image">📊</div>
+                    <div class="course-content">
+                        <span class="course-category">DATA</span>
+                        <h3 class="course-title">Machine Learning Basics</h3>
+                        <p class="course-instructor">By Calasow</p>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <span>⭐</span>
+                                <span>4.9</span>
+                            </div>
+                            <div class="course-price">$119</div>
+                        </div>
+                        <div class="course-details">
+                            <p><strong>Description:</strong> Introduction to machine learning algorithms and techniques. Build predictive models and understand AI fundamentals.</p>
+                            <p><strong>Duration:</strong> 65 hours | <strong>Lessons:</strong> 160 | <strong>Students:</strong> 10,500</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About SIULearn</h2>
+                    <p>SIULearn is a comprehensive online learning platform designed to help you achieve your educational and career goals. We offer a wide range of courses across various disciplines, taught by expert instructors.</p>
+                    <p>Our mission is to make quality education accessible to everyone, regardless of their location or schedule. Join thousands of students who are already advancing their careers with SIULearn.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>400+</h3>
+                            <p>Students</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100+</h3>
+                            <p>Courses</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>800+</h3>
+                            <p>Instructors</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <form class="contact-form" action="#" method="get">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SIULearn</h3>
+                    <p>Your gateway to quality online education</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#web-courses">Web Development</a></li>
+                        <li><a href="#design-courses">Design</a></li>
+                        <li><a href="#business-courses">Business</a></li>
+                        <li><a href="#data-courses">Data Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">LinkedIn</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SIULearn. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
